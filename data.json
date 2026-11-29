@@ -1,6 +1,15 @@
 {
  "ngay": [
   {
+   "ngay": "2026-11-29",
+   "tin": [],
+   "da_quet": 268,
+   "da_bo": {
+    "loại việc không làm": 6,
+    "không rõ là tin cho người mới": 2
+   }
+  },
+  {
    "ngay": "2026-11-28",
    "tin": [],
    "da_quet": 268,
@@ -572,5 +581,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-11-28 15:37"
+ "cap_nhat": "2026-11-29 15:12"
 }
