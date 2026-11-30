@@ -1,6 +1,35 @@
 {
  "ngay": [
   {
+   "ngay": "2026-11-30",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/operation-intern-vietnam-remote",
+     "ten": "Operation Intern | Vietnam | Remote",
+     "cong_ty": "SummitNext Technologies Sdn Bhd",
+     "link": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/operation-intern-vietnam-remote?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Nghiên cứu & Dữ liệu",
+      "Có tiếng Việt"
+     ],
+     "luong": "Không ghi",
+     "noi": "Việt Nam",
+     "loai": "Intern",
+     "dang": "2026-11-30",
+     "canh_bao": [],
+     "mo_ta": "Operations Intern – Vietnam\nLocation: Work From Home (Remote – Vietnam only)\nStipend: ~₫4,380,000 VND per month\nLanguage Requirement: Vietnamese (native proficiency)\nAbout the Role\nSummitNext is hiring Operations Interns in Vietnam to manage onboarding and data operations for AI research projects.\nKey Responsibilities\nParticipant Onboarding & Coordination\n- Recruit and onboard participants\n- Explain guidelines in Vietnamese\n- Ensure correct data submission\n- Follow-ups\nDatabase & Data Annotation Management\n- Maintain participant database\n- Support annotation tasks\n- Verify data quality\n- Update records\nMarketing & Outreach\n- Promote projects via:\n- University groups\n- Zalo / Telegram\n- Social media\n- Drive recruitment\n- Monitor campaigns\nAudio Data Collection\n- Manage audio data collection\n- Validate submissions\n- Ensure compliance\nEligibility\n- Currently pursuing college OR recently graduated\n- Must be based in Vietnam\n- Fluent in Vietnamese\n- Strong network\n- Self-motivated\n- Basic computer skills\nKnow more about us at:\n- Glassdoor: \n- Instagram: \n- LinkedIn: \nWebsite: \nOriginally posted on Himalayas"
+    }
+   ],
+   "da_quet": 273,
+   "da_bo": {
+    "đòi ngoại ngữ khác": 1,
+    "loại việc không làm": 5,
+    "công ty đã bỏ": 10,
+    "không rõ là tin cho người mới": 1
+   }
+  },
+  {
    "ngay": "2026-11-29",
    "tin": [],
    "da_quet": 268,
@@ -581,5 +610,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-11-29 15:12"
+ "cap_nhat": "2026-11-30 16:19"
 }
