@@ -1,6 +1,53 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-04",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/alignerr/jobs/ai-data-quality-analyst",
+     "ten": "AI Data Quality Analyst",
+     "cong_ty": "Alignerr",
+     "link": "https://himalayas.app/companies/alignerr/jobs/ai-data-quality-analyst?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI",
+      "Nghiên cứu & Dữ liệu"
+     ],
+     "luong": "Không ghi",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-03",
+     "canh_bao": [],
+     "mo_ta": "AI Data Quality Analyst\nAbout the Role\nAI is only as good as the feedback it receives — and that's where you come in. We're looking for sharp, detail-oriented people to review and evaluate AI-generated outputs across text, images, and structured data. Your assessments directly influence how AI models learn, improve, and respond to real-world users.\nThis is a fully remote, flexible contract role open to candidates from all professional backgrounds. No prior AI experience needed — just a keen eye for quality and a commitment to accuracy.\n- \nOrganization: Alignerr\n- \nType: Hourly Contract\n- \nLocation: Remote\n- \nCommitment: 10–40 hours/week\nWhat You'll Do\n- Review AI-generated responses across a variety of content types — text, images, and structured data\n- Evaluate outputs for factual accuracy, relevance, clarity, and consistency\n- Rate content quality using clear rubrics and structured guidelines\n- Identify errors, hallucinations, and areas where AI responses fall short\n- Write clear, actionable feedback that guides model improvement\n- Work across diverse topics and content categories\nWho You Are\n- Detail-oriented with strong analytical and critical thinking skills\n- Comfortable reading, evaluating, and critiquing written content\n- Able to follow structured guidelines and apply them consistently\n- Self-motivated and reliable — you can manage your own time and meet deadlines\n- Clear and concise written communicator in English\n- No AI, data, or technical background required — if you can spot when something's off, you're qualified\nNice to Have\n- Experience in editing, research, ..."
+    },
+    {
+     "khoa": "https://himalayas.app/companies/alignerr/jobs/video-annotation-specialist",
+     "ten": "Video Annotation Specialist",
+     "cong_ty": "Alignerr",
+     "link": "https://himalayas.app/companies/alignerr/jobs/video-annotation-specialist?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI",
+      "Nghiên cứu & Dữ liệu"
+     ],
+     "luong": "Không ghi",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-03",
+     "canh_bao": [],
+     "mo_ta": "Video Annotation Specialist (AI Training)\nAbout the Role\nWhat if your sharp eye for visual detail could directly shape how AI understands the world through video? We're looking for Video Annotation Specialists to segment, label, and describe video content that trains the next generation of AI models — helping machines learn to interpret what they see the way humans do.\nThis is a fully remote, flexible contract role open to anyone with strong visual attention and a methodical approach to work. No professional video or AI experience required — just a reliable internet connection and a commitment to quality.\n- \nOrganization: Alignerr\n- \nType: Hourly Contract\n- \nLocation: Remote\n- \nCommitment: 10–40 hours/week\nWhat You'll Do\n- Segment video footage into individual shots and scenes with precision\n- Annotate camera angles, shot sizes, camera movement, and on-screen action\n- Apply structured labels and tags using predefined categories and guidelines\n- Flag unclear shots, ambiguous transitions, or content that falls outside standard categories\n- Maintain consistent speed and accuracy across high-volume annotation workflows\n- Work independently on task-based assignments at your own pace\nWho You Are\n- Strong visual attention — you notice subtle differences others might miss\n- Comfortable working in web-based labeling tools or spreadsheets\n- Consistent and methodical when handling repetitive, detail-oriented tasks\n- Self-motivated and reliable when working independently\n- An interest in video, film, or visual media is a plus\n- No professional video production or AI experience ..."
+    }
+   ],
+   "da_quet": 318,
+   "da_bo": {
+    "loại việc không làm": 6,
+    "không thuộc nhóm hợp": 1,
+    "đòi 2 năm": 1,
+    "đòi ngoại ngữ khác": 1,
+    "không rõ là tin cho người mới": 6
+   }
+  },
+  {
    "ngay": "2026-12-03",
    "tin": [
     {
@@ -845,5 +892,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-03 05:17"
+ "cap_nhat": "2026-12-04 08:39"
 }
