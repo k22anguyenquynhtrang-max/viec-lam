@@ -1,6 +1,72 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-05",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/studylive/jobs/remote-ugc-creator-study-videos-7-video-bonus",
+     "ten": "Remote UGC Creator – Study Videos ($7/video + bonus)",
+     "cong_ty": "StudyLive",
+     "link": "https://himalayas.app/companies/studylive/jobs/remote-ugc-creator-study-videos-7-video-bonus?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Nội dung & Marketing"
+     ],
+     "luong": "Không ghi",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-05",
+     "canh_bao": [],
+     "mo_ta": "Location: Remote (English-speaking countries) · Type: Freelance / contract, part-time · Pay: $7 per video + $10 per 10,000 views (up to $150 per video) · Applications: rolling, no deadline\nHow to apply: Apply on our website — → click Apply now (about 5 minutes). We can only review applications submitted on our website, because the application includes a short sample video.\nAbout StudyLive\nStudyLive is a live cam-study app where students and test-takers turn on their cameras and study together, 24/7. We want real people sharing what studying with StudyLive actually looks like.\nWhat you'll do\n- Post on new Instagram and TikTok accounts just for this program, not your personal ones (we'll show you how to set them up)\n- Post 5–7 videos a week, the same video on both\n- Real study-life videos with your face on camera (vertical 9:16, 5–40 seconds, simple edits like captions)\n- No install pitches in your voice or captions, no feature lists, and no comment auto-replies that send links\n- Start with 2 weeks, then we agree on extending\nPay (about $150–$500+ a month with 5–7 videos a week)\n- $7 per video + $10 per 10,000 views (counted in units of 10,000), up to $150 per video\n- Based on views 14 days after posting, whichever is higher on Instagram or TikTok\n- Example: 12,840 views → $7 + $10 = $17 · 50,000 views → $7 + $50 = $57\n- We check views directly on the program accounts, so there's nothing for you to submit\n- Paid monthly via PayPal\nWho we're looking for\n- 18 or older\n- Based in an English-speaking country\n- Able to post at least 5 times a week, with your face on camera\n- Able ..."
+    },
+    {
+     "khoa": "https://himalayas.app/companies/micro1/jobs/ai-video-evaluator",
+     "ten": "AI Video Evaluator",
+     "cong_ty": "micro1",
+     "link": "https://himalayas.app/companies/micro1/jobs/ai-video-evaluator?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI",
+      "Nội dung & Marketing",
+      "Nghiên cứu & Dữ liệu"
+     ],
+     "luong": "12–15 USD/giờ",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-04",
+     "canh_bao": [],
+     "mo_ta": "Role Title: AI Video Evaluator\nRole Type: Contractor with flexible hours\nLocation: Remote\nmicro1 is engaging AI Video Evaluators to contribute to a customer's innovative robotics project. In this role, you'll watch short AI-generated video clips of hands and robot grippers interacting with everyday objects, and judge whether what happens is physically believable. Your timestamped ratings and side-by-side preferences will help train the next generation of video models used in robotics.\nKey responsibilities\n- Review short AI-generated video continuations that start from real human and robot demonstrations (doors, drawers, objects being grasped or moved).\n- Grade each clip against a task-specific rubric: whether events happen in a plausible order, whether objects move or change state in response to visible contact, and whether the scene ends in a reasonable state.\n- Timestamp the first visible physical error in each clip, such as a door opening before the hand touches the handle.\n- Flag expected events that can't be seen in the clip instead of guessing.\n- Compare two anonymous continuations from the same starting point, pick the more credible one (or mark a tie), and cite the specific event that decided it.\n- Accept continuations that differ from the original recording if they are still physically plausible and complete the task.\n- Write short, clear justifications that follow the guidelines consistently across large batches.\nRequired skills and qualifications\n- 1+ years of data annotation, rubric-based evaluation, or AI rating/grading work (e.g., RLHF, preference ranking, ..."
+    },
+    {
+     "khoa": "https://himalayas.app/companies/alignerr/jobs/ai-trainer-specialist",
+     "ten": "AI Trainer Specialist",
+     "cong_ty": "Alignerr",
+     "link": "https://himalayas.app/companies/alignerr/jobs/ai-trainer-specialist?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI",
+      "Nội dung & Marketing",
+      "Nghiên cứu & Dữ liệu"
+     ],
+     "luong": "Không ghi",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-04",
+     "canh_bao": [],
+     "mo_ta": "AI Trainer Specialist\nAbout the Role\nWhat if your attention to detail could directly influence how AI thinks, responds, and improves? We're looking for AI Trainer Specialists to complete structured evaluation and labeling tasks that sit at the heart of modern AI development. Your feedback helps AI systems become more accurate, reliable, and genuinely useful — and you'll do it entirely on your own schedule, from anywhere in the world.\nThis is a fully remote, flexible contract role open to motivated individuals from all professional backgrounds. No technical or AI experience required.\n- Organization: Alignerr\n- Type: Hourly Contract\n- Location: Remote\n- Commitment: 10–40 hours/week\nWhat You'll Do\n- Complete structured labeling, classification, and rating tasks that train AI systems to perform better\n- Evaluate AI-generated content across text, image, and audio formats for quality and accuracy\n- Follow detailed guidelines and rubrics to deliver consistent, high-quality assessments\n- Flag errors, inconsistencies, and low-quality outputs using provided evaluation tools\n- Work independently and asynchronously across a variety of task types and topics\nWho You Are\n- Sharp attention to detail — you notice things others miss\n- Self-motivated and able to manage your own time effectively\n- Strong written communication skills in English\n- Comfortable using web-based tools and platforms\n- Reliable and consistent in following instructions precisely\n- No prior AI, tech, or specialist experience required\nNice to Have\n- Background in writing, editing, research, or quality assurance\n- ..."
+    }
+   ],
+   "da_quet": 388,
+   "da_bo": {
+    "đòi ngoại ngữ khác": 4,
+    "loại việc không làm": 10,
+    "không thuộc nhóm hợp": 1,
+    "công ty đã bỏ": 33,
+    "cấp cao": 1,
+    "không rõ là tin cho người mới": 2
+   }
+  },
+  {
    "ngay": "2026-12-04",
    "tin": [
     {
@@ -892,5 +958,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-04 08:39"
+ "cap_nhat": "2026-12-05 15:40"
 }
