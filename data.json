@@ -1,6 +1,17 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-07",
+   "tin": [],
+   "da_quet": 339,
+   "da_bo": {
+    "loại việc không làm": 5,
+    "không rõ là tin cho người mới": 1,
+    "đòi 2 năm": 1,
+    "công ty đã bỏ": 1
+   }
+  },
+  {
    "ngay": "2026-12-06",
    "tin": [],
    "da_quet": 364,
@@ -968,5 +979,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-06 15:26"
+ "cap_nhat": "2026-12-07 16:18"
 }
