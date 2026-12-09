@@ -1,6 +1,34 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-09",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/micro1/jobs/data-annotator",
+     "ten": "Data Annotator",
+     "cong_ty": "micro1",
+     "link": "https://himalayas.app/companies/micro1/jobs/data-annotator?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI",
+      "Nghiên cứu & Dữ liệu"
+     ],
+     "luong": "6–10 USD/giờ",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-08",
+     "canh_bao": [],
+     "mo_ta": "Role Title: Data Annotator\nRole Type: Contractor\nLocation: Remote\nmicro1 is engaging Data Annotators to contribute expertise to a client-driven project focused on high-quality data labeling. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\nScope of Work\n- Precisely annotate video and audio samples according to detailed project guidelines and protocols.\n- Review, validate, and enhance existing annotations to maximize data accuracy and consistency.\n- Identify, flag, and document edge cases and ambiguous data points for further clarification.\n- Collaborate with project coordinators to clarify annotation criteria and resolve uncertainties.\n- Maintain meticulous records of completed annotations and submit deliverables within established milestones.\n- Provide feedback on annotation tools and workflow for continuous process improvement.\n- Ensure all annotated data meets quality assurance standards and project requirements.\nPreferred Qualifications\n- Demonstrated experience in data annotation, especially with video and audio content.\n- Exceptional attention to detail and a methodical approach to complex data tasks.\n- Proficiency in both written and verbal English communication.\n- Ability to interpret and execute highly specific annotation instructions.\n- Experience working independently on remote projects with minimal supervision.\n- Strong analytical skills, with the ..."
+    }
+   ],
+   "da_quet": 327,
+   "da_bo": {
+    "loại việc không làm": 4,
+    "công ty đã bỏ": 3,
+    "không rõ là tin cho người mới": 3
+   }
+  },
+  {
    "ngay": "2026-12-08",
    "tin": [],
    "da_quet": 330,
@@ -990,5 +1018,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-08 18:32"
+ "cap_nhat": "2026-12-09 19:14"
 }
