@@ -1,6 +1,57 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-10",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-vietnam",
+     "ten": "iPhone Video Recorder (Vietnam)",
+     "cong_ty": "micro1",
+     "link": "https://himalayas.app/companies/micro1/jobs/iphone-video-recorder-vietnam?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Nội dung & Marketing",
+      "Có tiếng Việt"
+     ],
+     "luong": "10–12 USD/giờ",
+     "noi": "Việt Nam",
+     "loai": "Contractor",
+     "dang": "2026-12-10",
+     "canh_bao": [
+      "Có nhắc giờ Mỹ, xem kỹ giờ làm"
+     ],
+     "mo_ta": "Role Title: iPhone Video Recorder (Vietnam)\nRole Type: Contractor\nLocation: Vietnam, Remote\nAs an iPhone Video Recorder, you’ll record real conversations, sing, or play live music on your iPhone, up to 10 videos in total. Each video must be at least 3 minutes of continuous recording.\nThis is a paid-per-task project. Every task shows exactly how much you’ll earn before you start (from $4.8 to $165). The more effort it takes (like recording in a group or in a public place), the more it pays.\nIf friends or family are in the video with you, payout is shared equally. For example, if an assignment pays $114 and 3 of you are in it, each person gets $38. Complete at least 3 assignments (you can do up to 10), and keep each video at least 1 minute long . No acting or editing experience is needed. You just need an iPhone 15 or newer, a MacBook or iMac, and friends or family members who are at least 18 years of age who can participate.\nWho we’re looking for\n- Age 18 or older.\n- Living in Vietnam.\n- Fluency in Vietnamese.\n- An iPhone 15 or newer, on the latest iOS.\n- Access to a Mac (MacBook or iMac) and a USB cable to install the app.\n- 2 to 3 friends, family members, or bandmates who will appear in some clips with you.\n- Conversationalists, singers, and musicians.\nWhat you’ll do\n- Install our recording app on your iPhone (from a Mac with a USB cable).\n- Claim up to 10 tasks from the task board and record one 3-minute video for each.\n- Choose from two kinds of tasks, in any combination: real conversations (1, 2, 3, or 3+ people talking) and live music (solo or group singing, one ..."
+    },
+    {
+     "khoa": "https://himalayas.app/companies/dextall/jobs/marketing-assistant",
+     "ten": "Marketing Assistant",
+     "cong_ty": "Dextall",
+     "link": "https://himalayas.app/companies/dextall/jobs/marketing-assistant?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Nội dung & Marketing"
+     ],
+     "luong": "2,200–2,900 EUR/tháng (khoảng 82tr/tháng)",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Full Time",
+     "dang": "2026-12-09",
+     "canh_bao": [
+      "Có nhắc 1 năm kinh nghiệm",
+      "Có nhắc giờ Mỹ, xem kỹ giờ làm"
+     ],
+     "mo_ta": "At Dextall, we don’t just build – we revolutionize. Our mission is to transform how commercial building exteriors are designed and constructed across the United States by blending cutting-edge technology with sustainable innovation.\nDextall is hiring a full-time Marketing Assistant to help run its inbound marketing engine.\nThe role is full-time and fully remote and open to candidates anywhere in the world.\nWorking hours - at least 3 hours a day overlapping with US Eastern time (9am-5pm NY time).\nYou will report to the Chief Communications Officer (CCO) and work with the marketing team, the in-house designer and the sales team in New York. Your job is to keep the engine running: content scheduled, data clean, campaigns tracked and follow-ups sent on time.\nDextall designs and manufactures prefabricated facade panels for multi-story buildings in the US. Our marketing reaches architects, developers and general contractors newsletter, LinkedIn, video, PR, social media and continuing-education sessions for architects.\nIn 2027 we aim to grow inbound project inquiries tenfold, from about 7 a month to about 74.\nKEY TASKS & RESPONSIBILITIES\nNewsletter and email:\n- Help build three monthly newsletter editions (Architects, Developers & Owners, Industry & GCs)\n- Report open rates, click rates and inquiries from subscribers after each send.\nLinkedIn and social media:\n- Schedule five company-page posts a week, built on our content series, with native video first.\n- Prepare ready-to-post material for about 10 employee advocates each month.\nContent operations:\n- Maintain the tagged asset ..."
+    }
+   ],
+   "da_quet": 334,
+   "da_bo": {
+    "đòi ngoại ngữ khác": 1,
+    "công ty đã bỏ": 2,
+    "không thuộc nhóm hợp": 1,
+    "loại việc không làm": 5,
+    "không rõ là tin cho người mới": 1
+   }
+  },
+  {
    "ngay": "2026-12-09",
    "tin": [
     {
@@ -1018,5 +1069,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-09 19:14"
+ "cap_nhat": "2026-12-10 21:58"
 }
