@@ -1,6 +1,88 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-11",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/tsmg/jobs/audio-data-collection-participant-vietnamese-language",
+     "ten": "Audio Data Collection Participant - Vietnamese language",
+     "cong_ty": "TSMG",
+     "link": "https://himalayas.app/companies/tsmg/jobs/audio-data-collection-participant-vietnamese-language?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI",
+      "Nghiên cứu & Dữ liệu",
+      "Có tiếng Việt"
+     ],
+     "luong": "Không ghi",
+     "noi": "Việt Nam",
+     "loai": "Contractor",
+     "dang": "2026-12-11",
+     "canh_bao": [],
+     "mo_ta": "Project Description\nWe are looking for participants to take part in a high-quality conversational audio data collection project designed to support AI training and development.\nParticipants will engage in natural, spontaneous, two-way conversations with another speaker. The goal is to capture authentic conversational speech, including natural interactions, interruptions, and overlapping dialogue.\nNo scripts or prepared text will be used. All conversations must be spontaneous and reflect natural communication.\nResponsibilities\n- Participate in natural, unscripted, two-way conversations.\n- Record conversations in an appropriate environment using high-quality audio recording equipment.\n- Ensure that both speakers are recorded simultaneously, with each speaker captured on a separate audio channel.\n- Capture natural speech patterns, including overlapping conversations and interruptions.\n- Follow all technical recording requirements and project guidelines.\n- Provide complete and accurate transcripts of recorded conversations.\n- Complete required audio annotations, including emotion, speaker gender, speaker location, and timestamped speaker diarization.\nRequirements\n- Ability to communicate naturally and spontaneously in conversations on various topics.\n- Access to suitable recording equipment capable of capturing high-quality audio.\n- Ability to meet the required audio specifications, including native recording at 48 kHz or higher.\n- Availability to participate in multiple recording sessions.\n- Attention to detail and ability to follow technical instructions.\n- Ability to ..."
+    },
+    {
+     "khoa": "https://himalayas.app/companies/micro1/jobs/video-data-collector-insta360-x5-or-x6-series",
+     "ten": "Video Data Collector (Insta360 X5 or X6 series)",
+     "cong_ty": "micro1",
+     "link": "https://himalayas.app/companies/micro1/jobs/video-data-collector-insta360-x5-or-x6-series?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI",
+      "Nghiên cứu & Dữ liệu"
+     ],
+     "luong": "10–25 USD/giờ",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-11",
+     "canh_bao": [],
+     "mo_ta": "Role Title: Video Data Collector (Insta360 X5 or X6 series)\nRole Type: Contractor\nLocation: Remote\nmicro1 is engaging Video Data Collectors (Insta360 X5 or X6 series) to support an innovative customer project across select countries: U.S., UK, Canada, India, Singapore, South Africa, New Zealand, and Australia. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.\nScope of Work\n- Record egocentric (first-person) video using a head-mounted Insta360 X5 or X6 camera while performing a range of everyday activities, based on a provided activity list.\n- Capture each activity as a single, continuous, uninterrupted clip (approximately 10 minutes each), ensuring all footage starts and ends with the entire activity.\n- Adhere strictly to privacy and consent guidelines, ensuring no other individuals are visible or audible in the recordings and avoiding the capture of personal or sensitive information on devices.\n- Follow detailed instructions for specific activities, including special routines (e.g., step-by-step screen-device usage or chewing gum) as required by the project.\n- Log and manage meta data for each video clip, including activity type, setting (indoor/outdoor), location description, and visible items (such as food).\n- Upload recorded video files and corresponding meta data through a secure, provided process, using a reliable internet connection.\n- Ensure compliance with ..."
+    },
+    {
+     "khoa": "https://himalayas.app/companies/crossover/jobs/ai-driven-learning-analyst-ukrainian-speaking",
+     "ten": "AI-Driven Learning Analyst - Ukrainian Speaking",
+     "cong_ty": "Crossover",
+     "link": "https://himalayas.app/companies/crossover/jobs/ai-driven-learning-analyst-ukrainian-speaking?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI",
+      "Nghiên cứu & Dữ liệu"
+     ],
+     "luong": "30 USD/giờ",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Full Time",
+     "dang": "2026-12-10",
+     "canh_bao": [
+      "Có nhắc 1 năm kinh nghiệm"
+     ],
+     "mo_ta": "- Compensation: $60,000 USD/year ($30 USD/hour)\n- Location: Worldwide\n- Work arrangement: Fully remote\n- Full-time: 40 hours/week\n- Flexible schedule\n- Long-term role\nIf you believe education should move faster, smarter, and with real accountability, this role was built for you.\nAt 2 Hour Learning, we compress what traditional schools stretch across an entire day into focused, high-impact learning cycles. That only works when academic decisions are precise, timely, and owned end-to-end. This role exists to do exactly that: turn messy student data into clear action and pair it with direct, high-trust student coaching that removes blockers fast.\nYou will sit at the intersection of analytics and human connection. One moment you’re analyzing performance data to spot risk early and justify placements with defensible reasoning. The next, you’re face-to-face with a student, diagnosing confusion in real time and helping them move forward before small issues become real failures. This is not a passive reporting role. You are accountable for outcomes.\nThis role is designed for people who want to see the impact of their thinking immediately. If you thrive on ownership, enjoy working directly with students, and take pride in helping kids learn twice as fast through better decisions, you’ll feel at home here.\nApply if you want your work to matter by the end of the week, not the end of the semester.\nWhat you will be doing\n- Analyze student performance data to produce clean, actionable academic reports that trigger timely interventions\n- Own academic outcomes for an assigned group of ..."
+    },
+    {
+     "khoa": "https://himalayas.app/companies/micro1/jobs/puzzle-solver-coding-8442281333",
+     "ten": "Puzzle Solver (Coding)",
+     "cong_ty": "micro1",
+     "link": "https://himalayas.app/companies/micro1/jobs/puzzle-solver-coding-8442281333?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Thiết kế & Web"
+     ],
+     "luong": "Không ghi",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-10",
+     "canh_bao": [],
+     "mo_ta": "Puzzle Solver (Coding)\nPay: $60–$120/hour\nLocation: Global, fully remote\nJob Type: Contractor (~15 hours per week)\nSchedule: Flexible—you choose the hours and days you work, including weekends if desired\nWe are looking for highly skilled competitive puzzle solvers to contribute to an AI training project involving algorithmic reasoning, debugging, constrained technical problems, and reproducible software solutions.\nThe work involves solving self-contained coding and technical challenges designed to test the capabilities of advanced AI models. A representative task may require exploring an unfamiliar codebase or terminal environment, understanding a precise objective, implementing a solution, testing it against hidden or explicit constraints, and producing a reproducible final result.\nWhat You’ll Work On\n- Solve self-contained coding, logic, debugging, and technical reasoning challenges.\n- Analyze unfamiliar problems and translate their requirements into implementable solutions.\n- Select appropriate algorithms, data structures, and problem-solving strategies.\nRequired Qualifications\n- A Codeforces profife is a must\n- Strong understanding of common data structures and algorithms.\n- Ability to reason carefully about constraints, complexity, edge cases, and correctness.\n- Experience debugging unfamiliar code or solving technically ambiguous problems.\nA public or otherwise verifiable Codeforces profile demonstrating meaningful competitive-programming experience is nice to have.\nProcess\n- Apply to the role and complete the screening questions.\n- Complete an AI interview of ..."
+    }
+   ],
+   "da_quet": 313,
+   "da_bo": {
+    "công ty đã bỏ": 1,
+    "không rõ là tin cho người mới": 5,
+    "loại việc không làm": 6,
+    "đòi ngoại ngữ khác": 3
+   }
+  },
+  {
    "ngay": "2026-12-10",
    "tin": [
     {
@@ -1069,5 +1151,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-10 21:58"
+ "cap_nhat": "2026-12-11 22:58"
 }
