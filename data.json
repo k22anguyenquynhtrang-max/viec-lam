@@ -1,6 +1,37 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-14",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/essence-of-email/jobs/email-designer-klaviyo",
+     "ten": "Email Designer (Klaviyo)",
+     "cong_ty": "Essence of Email",
+     "link": "https://himalayas.app/companies/essence-of-email/jobs/email-designer-klaviyo?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Nội dung & Marketing",
+      "Thiết kế & Web"
+     ],
+     "luong": "Không ghi",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Full Time",
+     "dang": "2026-12-14",
+     "canh_bao": [
+      "Có nhắc 1 năm kinh nghiệm"
+     ],
+     "mo_ta": "About us & the role\nAt The Better Creative, we’re all about email design—our one and only focus. As our next Email Designer, you’ll craft captivating emails and bring them to life on different Email Service Provider (ESP) platforms.\nTo learn more about us, check out this page.\nWhat you'll get from us\n- \nDays-Off Package: Enjoy an evolving vacation plan that grows the longer you’re with us.\n- \nRemote-First Culture: Work from home or anywhere you prefer.\n- \nSupportive Team: Friendly people, detailed processes, and clear guidelines to help you succeed.\nWhat you'll be working on\n- \nEmail Creation: Use our master templates to design and build an average of 3 emails daily.\n- \nGraphic Design: Develop visuals for emails and popups following client briefs.\n- \nTemplate Implementation: Build and integrate master templates into Stripo.\n- \nFeedback Integration: Follow detailed briefs closely, incorporating feedback swiftly and accurately.\n- \nTimely Turnaround: Deliver email designs within a 1-5 day timeframe, depending on client needs.\nMust-haves and nice-to-haves\n- \nExperience: 1+ years in graphic design or at least 6 months in a marketing agency setting.\n- \nTechnical Skills: Proficiency in ESP platforms (like Klaviyo, Mailchimp), Figma, Photoshop, Adobe, and Illustrator.\n- \nEnglish Skills: Strong written and spoken English.\n- \nEmail Marketing Experience: Previous experience in email design is a bonus.\nLocation and hours\nFully Remote: We’re a remote-first company, so you can work from wherever you like!\nWorking hours\nMonday to Friday with core working hours.\nWhat to expect next\n- ..."
+    }
+   ],
+   "da_quet": 309,
+   "da_bo": {
+    "lương giờ thấp": 1,
+    "không rõ là tin cho người mới": 4,
+    "loại việc không làm": 11,
+    "đòi 5 năm": 1
+   }
+  },
+  {
    "ngay": "2026-12-13",
    "tin": [],
    "da_quet": 304,
@@ -1206,5 +1237,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-13 21:02"
+ "cap_nhat": "2026-12-14 22:07"
 }
