@@ -1,6 +1,48 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-16",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/talentpairing/jobs/english-voice-writer-contract-position",
+     "ten": "English Voice Writer (Contract Position)",
+     "cong_ty": "Talentpairing",
+     "link": "https://himalayas.app/companies/talentpairing/jobs/english-voice-writer-contract-position?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Nội dung & Marketing"
+     ],
+     "luong": "Không ghi",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-15",
+     "canh_bao": [],
+     "mo_ta": "## Company Overview\nTalentpairing is a dynamic and innovative company dedicated to connecting talented individuals with exciting opportunities across the globe. We pride ourselves on fostering a creative and inclusive environment where ideas can flourish and careers can thrive. ## Position Summary\nWe are seeking an enthusiastic and creative English Voice Writer to join our team on a contract basis. This international position offers the opportunity to work with a diverse group of professionals and contribute to engaging content that resonates with audiences worldwide. ## Key Responsibilities\n* Develop and write compelling voice scripts for various projects. * Collaborate with team members to ensure content aligns with project goals. * Adapt writing style to suit different audiences and platforms. * Revise and edit scripts based on feedback from stakeholders.\n## Qualifications\n* 0-5 years of experience in writing or a related field. * Strong command of the English language and excellent writing skills. * Ability to work independently and manage multiple projects simultaneously. * Creative mindset with a keen attention to detail.\n## Preferred Skills\n* Experience in voice writing or scriptwriting. * Familiarity with digital content creation and multimedia platforms. * Strong communication and collaboration skills.\n## Additional Information\nThis is a contract position with flexible working hours, allowing you to work from anywhere in the world. Join us in creating impactful content that reaches a global audience.\nOriginally posted on Himalayas"
+    },
+    {
+     "khoa": "https://himalayas.app/companies/cirrocraft/jobs/product-design-intern",
+     "ten": "Product Design Intern",
+     "cong_ty": "CirroCraft",
+     "link": "https://himalayas.app/companies/cirrocraft/jobs/product-design-intern?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Thiết kế & Web"
+     ],
+     "luong": "Không ghi",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Intern",
+     "dang": "2026-12-14",
+     "canh_bao": [],
+     "mo_ta": "Category: Technology\nLocation:\nCirroCraft is an official Zoho implementation partner. We believe the future of software is outcome first, and we are built for this shift. We design and run business systems, owning the outcomes so our customers see real impact, not just great implementations.\nWe work with frontier AI models like Claude, Gemini, and ChatGPT alongside Zoho's own Zia. So beyond building systems with a long-term, foundational approach, every system we build delivers immediate, meaningful business impact.\nWe are a globally distributed team across Canada, USA, Ireland, UK & India. Founded by Zoho alumni with high conviction in the platform, our team brings clarity, hands-on experience, and practical guidance to every engagement.\nWe are building Cirro on a few principles we live by:\n- High standards across every function that we don't compromise on\n- Smart, hard work beats talent\n- We keep learning\n- Rewards and compensation are based on outcomes, without a cap\nOur work is fundamentally about people and their business needs, so we hold ourselves to being fair, dependable, and easy to work with. Whether it is a client or a teammate, we want the other person to succeed as much as we want to ourselves.\nAbout the role\nThis is a 3-month, remote, unpaid internship for people interested in how products actually work, not just how they look, and want to build a career in product design and AI-native software. Based on performance and mutual agreement, it can be extended to 6 months.\nThis is a global role across time zones, so we track outcomes, not hours. By the end, your ..."
+    }
+   ],
+   "da_quet": 312,
+   "da_bo": {
+    "loại việc không làm": 2,
+    "không rõ là tin cho người mới": 1
+   }
+  },
+  {
    "ngay": "2026-12-14",
    "tin": [
     {
@@ -1237,5 +1279,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-14 22:07"
+ "cap_nhat": "2026-12-16 02:56"
 }
