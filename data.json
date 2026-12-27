@@ -1,6 +1,34 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-27",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-operating-officer-coo",
+     "ten": "Chief Operating Officer (COO)",
+     "cong_ty": "Birdfeed AI",
+     "link": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-operating-officer-coo?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "Nghiên cứu & Dữ liệu"
+     ],
+     "luong": "120,000 USD/năm (khoảng 263tr/tháng)",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Full Time",
+     "dang": "2026-12-26",
+     "canh_bao": [],
+     "mo_ta": "About Birdfeed\nBirdfeed is a Shopify app that shows store owners whether ChatGPT names their shop when shoppers ask it what to buy. It asks ChatGPT the questions shoppers might ask, then shows how often the store comes up, who gets named instead and what the answers get wrong. It then suggests clearer product wording, written from facts already on the store. The owner approves every change and can undo it, and Birdfeed keeps checking to see what changed. We're pre-launch: the product is built and we're preparing to submit it to the Shopify App Store.\nThe role\nYou'll work directly with the CEO and run how Birdfeed operates day to day, so the CEO can focus on product and growth. You'll turn priorities into plans, owners and deadlines, and own whole areas of the business from day one. This is a generalist seat, and what you work on will change as the company grows.\nWhat you'll do\n- Turn the CEO's priorities into clear plans, owners and deadlines, and see them through\n- Run the operating rhythm: weekly planning, meetings, updates and follow-ups\n- Own the operational basics: finance admin, legal and compliance paperwork, tools and suppliers\n- Lead hiring and onboarding as the team grows\n- Prepare briefings and materials for customers and partners\n- Spot problems early and fix them before they become expensive\nWhat you'll get\n- Daily, direct work with the CEO\n- Real ownership early, with scope that grows as fast as you can handle it\n- A view of the whole business, and a strong base for a future operating, founder or leadership role\n- A fully remote, full-time role at $120,000 ..."
+    }
+   ],
+   "da_quet": 295,
+   "da_bo": {
+    "loại việc không làm": 7,
+    "đòi ngoại ngữ khác": 2,
+    "công ty đã bỏ": 13,
+    "cấp cao": 2
+   }
+  },
+  {
    "ngay": "2026-12-26",
    "tin": [],
    "da_quet": 294,
@@ -1545,5 +1573,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-26 13:54"
+ "cap_nhat": "2026-12-27 13:46"
 }
