@@ -1,6 +1,37 @@
 {
  "ngay": [
   {
+   "ngay": "2026-12-31",
+   "tin": [
+    {
+     "khoa": "https://himalayas.app/companies/zero-to-hero-trading/jobs/student-onboarding-specialist",
+     "ten": "Student Onboarding Specialist",
+     "cong_ty": "Zero To Hero Trading",
+     "link": "https://himalayas.app/companies/zero-to-hero-trading/jobs/student-onboarding-specialist?utm_source=api",
+     "nguon": "Himalayas",
+     "nhom": [
+      "AI"
+     ],
+     "luong": "2,000–3,000 USD/tháng (khoảng 79tr/tháng)",
+     "noi": "Mọi nước (có Việt Nam)",
+     "loai": "Contractor",
+     "dang": "2026-12-30",
+     "canh_bao": [
+      "Có nhắc giờ Mỹ, xem kỹ giờ làm"
+     ],
+     "mo_ta": "The first call decides how a new student feels about the months ahead. We need someone who makes that call clear, warm and honest, every time.\nAbout us\nWe are an online trading education company. Our students learn through a structured course, live group sessions and 1:1 coaching. About 100 new students join every month, mostly beginners, and many feel nervous about starting.\nAbout the role\nYou run one-to-one onboarding calls on Zoom, and nothing else. In your first two weeks you watch, practise and run calls with a senior coach beside you. After that, you lead your own calls. Success means every student leaves with a clear plan, a booked next step and honest expectations.\nWhat you will do\n- Lead up to 25 onboarding calls a week, about 45 minutes each, camera on\n- Prepare before each call: read the handoff notes, check the contract, confirm access\n- Listen for the student’s real goal and explain the program in simple words\n- Book the first coaching session together, before the call ends\n- Write clear notes the same day, so the next coach knows the student\n- Tell the team lead the same day when a student has doubts\nWhat is hard about it\nSome students arrive worried about money, unsure about their choice, or lost with technology. You stay calm, ask what is behind it, and bring in the right person. You never promise results and you never pressure anyone. Every call is recorded, and you get regular feedback on your calls.\nWhat you need\n- At least 1 year of work speaking directly with customers, students or patients\n- Fluent spoken and written English\n- Flexible availability ..."
+    }
+   ],
+   "da_quet": 262,
+   "da_bo": {
+    "loại việc không làm": 4,
+    "không rõ là tin cho người mới": 1,
+    "không thuộc nhóm hợp": 1,
+    "đòi ngoại ngữ khác": 1,
+    "công ty đã bỏ": 1
+   }
+  },
+  {
    "ngay": "2026-12-30",
    "tin": [],
    "da_quet": 283,
@@ -1602,5 +1633,5 @@
    "da_bo": {}
   }
  ],
- "cap_nhat": "2026-12-30 14:31"
+ "cap_nhat": "2026-12-31 14:36"
 }
